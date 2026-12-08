@@ -38,7 +38,11 @@
 
 [Leer el caso completo →](01-unsupervised-learning/wholesale-customer-segmentation/)
 
-### 02 · med360-agent · Dr. Medici
+## Prácticas y creación de agentes
+
+Laboratorio de ejercicios aplicados de punta a punta: agentes, datos e infraestructura, separados de los proyectos académicos por paradigma.
+
+### med360-agent · Dr. Medici
 
 **Agente RAG** para Medicamentum360, una plataforma de e-learning médico. Combina Groq (Llama 3.3 70B) con una base de conocimiento local, con degradación controlada cuando el LLM no responde, y se despliega con Docker + Nginx en Oracle Cloud.
 
@@ -46,8 +50,16 @@
 
 [Repositorio](https://github.com/willestingbio/med360-agent) · [Ficha](00-practicas-y-creacion-de-agentes/med360-agent/)
 
+### Airbyte + PokéAPI → PostgreSQL
+
+**Pipeline ETL** de punta a punta: conector propio de PokéAPI con Connector Builder, destino PostgreSQL en Docker, notificaciones a Telegram y 10 incidencias documentadas con causa raíz.
+
+`Airbyte` · `kind` · `Helm` · `Docker` · `PostgreSQL` · `pgAdmin` · `Telegram API`
+
+[Ficha](00-practicas-y-creacion-de-agentes/airbyte-etl-pokeapi/) · [Informe PDF](00-practicas-y-creacion-de-agentes/airbyte-etl-pokeapi/report/informe_airbyte_etl_pokeapi.pdf)
+
 > [!TIP]
-> Cada proyecto es autocontenido. Entra en su carpeta y encontrarás su README, el cuaderno ejecutado, el informe y las figuras.
+> Cada proyecto es autocontenido. Entra en su carpeta y encontrarás su README y los materiales disponibles: cuaderno ejecutado, informe, figuras o documento técnico.
 
 ## Stack
 
@@ -64,9 +76,12 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 
-**Agentes e infraestructura**  
+**Agentes, datos e infraestructura**  
 ![Groq](https://img.shields.io/badge/Groq-F55036)
 ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?logo=gradio&logoColor=white)
+![Airbyte](https://img.shields.io/badge/Airbyte-6C3EF4)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bot-26A5E4?logo=telegram&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?logo=nginx&logoColor=white)
 ![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?logo=oracle&logoColor=white)
@@ -81,6 +96,10 @@ applied-machine-learning/
 ├── assets/
 │   └── banner.svg
 ├── 00-practicas-y-creacion-de-agentes/
+│   ├── airbyte-etl-pokeapi/
+│   │   ├── README.md
+│   │   └── report/
+│   │       └── informe_airbyte_etl_pokeapi.pdf
 │   └── med360-agent/
 │       └── README.md
 └── 01-unsupervised-learning/
@@ -131,7 +150,7 @@ Estudiante del Máster en Inteligencia Artificial en la Universidad Europea y co
 <details>
 <summary>English summary</summary>
 
-Applied Machine Learning is a portfolio of reproducible Machine Learning projects organized by learning paradigm. Each project ships a runnable notebook, a technical report and the figures behind its conclusions. The first project compares K-means, agglomerative clustering and DBSCAN on synthetic geometries and the UCI Wholesale Customers dataset, concluding that K-means (k = 3) on `log1p + RobustScaler` is the most stable and actionable segmentation (ARI = 0.894 ± 0.062). A separate lab section collects end-to-end agent builds such as `med360-agent`, a RAG assistant for a medical e-learning platform.
+Applied Machine Learning is a portfolio of reproducible Machine Learning projects organized by learning paradigm. Each project ships a runnable notebook, a technical report and the figures behind its conclusions. The first project compares K-means, agglomerative clustering and DBSCAN on synthetic geometries and the UCI Wholesale Customers dataset, concluding that K-means (k = 3) on `log1p + RobustScaler` is the most stable and actionable segmentation (ARI = 0.894 ± 0.062). A separate lab section collects end-to-end builds: `med360-agent`, a RAG assistant for a medical e-learning platform, and an Airbyte ETL practice that syncs a custom PokéAPI connector into PostgreSQL with Telegram webhook notifications.
 
 </details>
 
