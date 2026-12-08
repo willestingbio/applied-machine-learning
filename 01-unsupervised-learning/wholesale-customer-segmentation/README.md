@@ -154,4 +154,5 @@ El cuaderno descarga el CSV directamente desde la UCI; no se requieren datos loc
 ## Autor
 
 **William Francisco Ospino López** · Máster en Inteligencia Artificial  
-Asignatura: Machine Learning (UA3 · Actividad 1) · Diciembre 2026
+Asignatura: Machine Learning (UA3 · Actividad 1) · Diciembre 2026  
+GitHub: [@willestingbio](https://github.com/willestingbio)
