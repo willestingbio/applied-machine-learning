@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Applied Machine Learning · Portafolio de William Francisco Ospino López</title>
+  <desc id="desc">Banner con el título Applied Machine Learning y una red abstracta de tres clusters de datos.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A111F"/>
+      <stop offset="0.6" stop-color="#0C1828"/>
+      <stop offset="1" stop-color="#0D2B2D"/>
+    </linearGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#FFFFFF" stroke-opacity="0.035"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <circle cx="1010" cy="160" r="210" fill="url(#glow)"/>
+
+  <!-- conexiones entre clusters -->
+  <g stroke="#E2E8F0" stroke-opacity="0.13" stroke-width="1">
+    <path d="M1000 132 L1085 196"/>
+    <path d="M968 168 L930 226"/>
+    <path d="M1088 226 L948 238"/>
+  </g>
+
+  <!-- cluster cian -->
+  <ellipse cx="982" cy="126" rx="70" ry="58" fill="none" stroke="#22D3EE" stroke-opacity="0.30" stroke-dasharray="5 7" transform="rotate(-14 982 126)"/>
+  <g stroke="#22D3EE" stroke-opacity="0.28" stroke-width="1">
+    <path d="M952 92 L1004 102 M1004 102 L1022 126 M1022 126 L1000 148 M1000 148 L962 164 M962 164 L944 120 M944 120 L952 92 M978 84 L1022 126 M970 140 L1000 148 M978 84 L970 140"/>
+  </g>
+  <g fill="#22D3EE">
+    <circle cx="952" cy="92" r="4.5"/>
+    <circle cx="978" cy="84" r="3.5"/>
+    <circle cx="1004" cy="102" r="4"/>
+    <circle cx="1022" cy="126" r="5"/>
+    <circle cx="1000" cy="148" r="3.5"/>
+    <circle cx="970" cy="140" r="4"/>
+    <circle cx="944" cy="120" r="3.5"/>
+    <circle cx="962" cy="164" r="4.5"/>
+    <circle cx="992" cy="170" r="3"/>
+    <circle cx="1016" cy="158" r="3.5"/>
+  </g>
+
+  <!-- cluster ámbar -->
+  <ellipse cx="1088" cy="210" rx="62" ry="52" fill="none" stroke="#F59E0B" stroke-opacity="0.30" stroke-dasharray="5 7" transform="rotate(10 1088 210)"/>
+  <g stroke="#F59E0B" stroke-opacity="0.26" stroke-width="1">
+    <path d="M1062 184 L1088 176 M1088 176 L1112 192 M1112 192 L1128 216 M1128 216 L1110 240 M1110 240 L1084 246 M1084 246 L1060 226 M1060 226 L1062 184 M1078 204 L1112 192 M1084 246 L1078 204"/>
+  </g>
+  <g fill="#F59E0B">
+    <circle cx="1062" cy="184" r="4"/>
+    <circle cx="1088" cy="176" r="3.5"/>
+    <circle cx="1112" cy="192" r="4.5"/>
+    <circle cx="1128" cy="216" r="3.5"/>
+    <circle cx="1110" cy="240" r="4"/>
+    <circle cx="1084" cy="246" r="3.5"/>
+    <circle cx="1060" cy="226" r="4"/>
+    <circle cx="1078" cy="204" r="3"/>
+    <circle cx="1100" cy="214" r="3.5"/>
+    <circle cx="1120" cy="174" r="3"/>
+  </g>
+
+  <!-- cluster violeta -->
+  <ellipse cx="932" cy="232" rx="56" ry="46" fill="none" stroke="#A78BFA" stroke-opacity="0.30" stroke-dasharray="5 7" transform="rotate(-8 932 232)"/>
+  <g stroke="#A78BFA" stroke-opacity="0.26" stroke-width="1">
+    <path d="M906 214 L928 204 M928 204 L950 222 M950 222 L958 246 M958 246 L938 262 M938 262 L914 252 M914 252 L906 214 M920 236 L950 222 M914 252 L920 236"/>
+  </g>
+  <g fill="#A78BFA">
+    <circle cx="906" cy="214" r="3.5"/>
+    <circle cx="928" cy="204" r="4"/>
+    <circle cx="950" cy="222" r="3.5"/>
+    <circle cx="958" cy="246" r="4"/>
+    <circle cx="938" cy="262" r="3.5"/>
+    <circle cx="914" cy="252" r="4"/>
+    <circle cx="896" cy="236" r="3"/>
+    <circle cx="920" cy="236" r="3.5"/>
+    <circle cx="942" cy="208" r="3"/>
+  </g>
+
+  <!-- texto -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="72" y="88" fill="#67E8F9" font-size="15" letter-spacing="5">WILLIAM FRANCISCO OSPINO LÓPEZ</text>
+    <text x="72" y="168" fill="#F8FAFC" font-size="56" font-weight="700" letter-spacing="-1">Applied Machine Learning</text>
+    <text x="72" y="210" fill="#94A3B8" font-size="21">Portafolio de proyectos · Del dato a la decisión</text>
+  </g>
+
+  <!-- etiquetas -->
+  <g font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">
+    <rect x="72" y="250" width="118" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="131" y="272" text-anchor="middle" fill="#CBD5E1">Clustering</text>
+
+    <rect x="202" y="250" width="132" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="268" y="272" text-anchor="middle" fill="#CBD5E1">Agentes RAG</text>
+
+    <rect x="346" y="250" width="162" height="34" rx="17" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="427" y="272" text-anchor="middle" fill="#CBD5E1">ML reproducible</text>
+  </g>
+</svg>

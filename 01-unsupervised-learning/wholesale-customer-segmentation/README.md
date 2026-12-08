@@ -1,21 +1,44 @@
-# Segmentación de clientes mayoristas
+<div align="center">
+  <img src="figures/perfiles.png" alt="Perfil mediano de gasto anual por segmento" width="88%">
 
-**Clustering no supervisado sobre Wholesale Customers (UCI 292)**  
-K-means · Jerárquico aglomerativo · DBSCAN · PCA · Validación interna y estabilidad
+  <h1>Segmentación de clientes mayoristas</h1>
 
-![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?logo=scikit-learn&logoColor=white)
-![Dataset](https://img.shields.io/badge/dataset-UCI%20292-8A2BE2)
+  <p><b>Clustering no supervisado sobre Wholesale Customers (UCI 292)</b><br>
+  K-means · Jerárquico aglomerativo · DBSCAN · PCA · Validación interna y estabilidad</p>
 
-[← Volver al índice](../../README.md) · [Cuaderno](notebook/clustering_wholesale_customers.ipynb) · [Informe técnico](report/informe_clustering_wholesale.pdf)
+  <p>
+    <img alt="Python" src="https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white">
+    <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?logo=scikit-learn&logoColor=white">
+    <img alt="Dataset UCI 292" src="https://img.shields.io/badge/dataset-UCI%20292-8A2BE2">
+  </p>
+
+  <p>
+    <a href="../../README.md">← Portafolio</a> ·
+    <a href="notebook/clustering_wholesale_customers.ipynb">Cuaderno</a> ·
+    <a href="report/informe_clustering_wholesale.pdf">Informe técnico</a>
+  </p>
+</div>
 
 ---
+
+> [!IMPORTANT]
+> **K-means (k = 3)** sobre `log1p + RobustScaler` es la segmentación más estable y accionable: separa tres perfiles de compra con **ARI = 0,894 ± 0,062** en 30 submuestras. DBSCAN no es adecuado aquí: para evitar colapsar en un solo grupo, descarta el **36,6 %** de la cartera como ruido.
+
+| ARI | Silueta | Segmentos | Ruido DBSCAN |
+|:--:|:--:|:--:|:--:|
+| **0,894 ± 0,062** | **0,245** | **3** | **36,6 %** |
 
 ## Resumen
 
 Se comparan tres familias de aprendizaje no supervisado —**K-means** (partición), **clustering jerárquico aglomerativo** y **DBSCAN** (densidad)— sobre tres geometrías sintéticas (`blobs`, `moons`, `circles`) y sobre el conjunto real *Wholesale Customers* de la UCI (n = 440). El objetivo no es declarar un único algoritmo ganador, sino analizar cómo los supuestos geométricos, el escalado y los valores atípicos condicionan las particiones.
 
 En los datos reales, donde la nube de clientes forma un continuo sin cavidades vacías pronunciadas, **K-means con k = 3** sobre datos transformados con `log1p` y `RobustScaler` ofrece una partición operativa útil y estable (**ARI = 0,894 ± 0,062**, silueta 0,245) en tres segmentos asociados al canal de distribución (**V = 0,618**). DBSCAN resulta inadecuado al etiquetar el **36,6 %** de la cartera como ruido para evitar el colapso en un único grupo.
+
+### Hallazgos en 30 segundos
+
+- **El escalado manda:** sin `log1p`, K-means colapsa en `[395, 44, 1]` (ARI ≤ 0,077).
+- **La métrica no es la decisión:** `complete` logra la mejor silueta (0,292) con grupos degenerados `[398, 37, 5]`.
+- **Densidad ≠ continuo:** DBSCAN funciona en `moons`/`circles`, pero no en la nube continua de clientes.
 
 ## Objetivo
 
